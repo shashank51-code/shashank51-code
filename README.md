@@ -20,9 +20,7 @@
 
 
 ## Currently Learning
-- Microservices
 - Docker
-- System Design
 - DSA
 
 📫 LinkedIn:
