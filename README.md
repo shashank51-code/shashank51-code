@@ -1,32 +1,34 @@
 # Hi, I'm Shashank Kudha 👋
 
-B.Tech in Computer Science (AI & ML), 2026 | Java backend development
+**B.Tech CSE (AI & ML), 2026 | Java backend development | API & manual testing**
 
-I enjoy building Java applications, working with databases, and understanding how APIs and application logic work together. I'm looking for entry-level software development opportunities.
-
-## Tech stack
-
-- **Languages:** Java, SQL, HTML, CSS, JavaScript
-- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs
-- **Databases:** PostgreSQL, MySQL
-- **Tools:** Git, GitHub, Maven, Postman
+I'm interested in entry-level software engineering, Java backend development and QA roles. I work with Java, Spring Boot, SQL and REST APIs and enjoy understanding how application logic, databases and testing fit together.
 
 ## Featured projects
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Employee Payroll System](https://github.com/shashank51-code/EmployeePayrollSystem) | Spring Boot, role-based access, PostgreSQL, payroll APIs and reports |
-| [Personal Expense Tracker](https://github.com/shashank51-code/personal-expense-tracker) | Spring Boot, Thymeleaf, PostgreSQL, expense tracking and Docker setup |
-| [Task Tracker](https://github.com/shashank51-code/TaskTracker) | Java 17, Spring Boot backend, JPA, PostgreSQL and Docker configuration |
-| [Bank Management System](https://github.com/shashank51-code/BankManagementSystem) | Core Java, embedded HTTP server, account and transaction management |
-| [Helpdesk Ticket Management (Core Java)](https://github.com/shashank51-code/core-java-ticket-management-system) | OOP, DAO-based data access and ticket assignment, priority and status |
+| Project | What to explore | Demo & evidence |
+| --- | --- | --- |
+| [LedgerPay · Payroll](https://github.com/shashank51-code/employee-payroll-springboot) | Spring Boot, PostgreSQL, role gates, payroll snapshots and reporting | [Live demo](https://ledgerpay-payroll.onrender.com/) · [45/45 HTTP checks](https://github.com/shashank51-code/employee-payroll-springboot/blob/main/docs/API-TEST-REPORT.md) |
+| [DeskFlow · Helpdesk](https://github.com/shashank51-code/internal-helpdesk-springboot) | REST APIs, ticket lifecycle, role isolation, CSRF and audit history | [Live demo](https://deskflow-helpdesk.onrender.com/) · [46/46 HTTP checks](https://github.com/shashank51-code/internal-helpdesk-springboot/blob/main/docs/API-TEST-REPORT.md) |
+| [SQL Visualizer](https://github.com/shashank51-code/sql-visualizer) | Interactive SQL queries, joins, aggregation and step-by-step execution | [Live demo](https://sql-visualizer-ochre.vercel.app/) |
 
-## Learning & practice
+[**Project walkthroughs, screenshots and reproducible API test evidence →**](https://github.com/shashank51-code/shashank51-code/blob/main/PROJECT-WALKTHROUGHS.md)
 
-- [Java number problem solving](https://github.com/shashank51-code/java-number-problem-solving) — Java logic, numerical problems and arrays.
-- [SQL Visualizer](https://github.com/shashank51-code/sql-visualizer) — browser-based SQL playground with step-by-step visual learning. [Live demo](https://sql-visualizer-ochre.vercel.app).
-- Currently learning Docker, DSA, Selenium and TestNG.
+These are AI-assisted learning and portfolio demos using sample data, not professional production deployments. The HTTP test counts refer to recorded runs against isolated synthetic databases.
 
-## Connect
+## Technical interests
 
-[LinkedIn](https://www.linkedin.com/in/shashank-kudha-5ba284252)
+- **Java / backend:** Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs
+- **Databases:** SQL, PostgreSQL, MySQL
+- **Quality assurance:** Manual testing, API testing, test cases, regression testing and defect reporting
+- **Tools:** Git, GitHub, Maven, Postman
+- **Learning:** DSA, Selenium, TestNG, Docker and HTML/CSS/JavaScript fundamentals
+
+## More projects & practice
+
+- [Personal Expense Tracker](https://github.com/shashank51-code/personal-expense-tracker) · [Task Tracker](https://github.com/shashank51-code/TaskTracker)
+- [Bank Management System](https://github.com/shashank51-code/BankManagementSystem) · [Core Java Helpdesk](https://github.com/shashank51-code/core-java-ticket-management-system)
+- [Earlier Employee Payroll System](https://github.com/shashank51-code/EmployeePayrollSystem)
+- [Java number problem solving](https://github.com/shashank51-code/java-number-problem-solving)
+
+[Connect on LinkedIn](https://www.linkedin.com/in/shashank-kudha-5ba284252)
